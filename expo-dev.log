@@ -1,0 +1,633 @@
+Starting project at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+
+An update for expo is available: 58.0.17 → ~58.1.1
+18 other packages may need updating. Run npx expo install --check for details.
+Logs for your project will appear below.
+Web Bundled 14433ms node_modules\expo-router\entry.js (1479 modules)
+Web Bundled 2773ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 434ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  ERROR  
+
+Code: subject-card.tsx
+[0m [90m 30 |[39m
+ [90m 31 |[39m   [36mreturn[39m (
+[31m[1m>[22m[39m[90m 32 |[39m     [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mcard[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mtint }]}[33m>[39m
+ [90m    |[39m                                                          [31m[1m^[22m[39m
+ [90m 33 |[39m       [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mstripe[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mbar }]} [33m/[39m[33m>[39m
+ [90m 34 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mbody}[33m>[39m
+ [90m 35 |[39m         [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mtop}[33m>[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:32:58)
+  Refresh.performReactRefresh (node_modules\expo\build\async-require\setupFastRefresh.js:17:29)
+  subjects.map$argument_0 (app\index.tsx:64:13)
+  HomePane (app\index.tsx:63:21)
+  ThemeCrossfade.props.render (app\index.tsx:123:11)
+  map$argument_0 (src\components\theme-crossfade.tsx:43:14)
+  ThemeCrossfade (src\components\theme-crossfade.tsx:32:47)
+  Index (app\index.tsx:119:7)
+  RootLayout (app\_layout.tsx:25:15)
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading 'tint')] 
+
+Code: subject-card.tsx
+[0m [90m 23 |[39m }[33m;[39m
+ [90m 24 |[39m
+[31m[1m>[22m[39m[90m 25 |[39m [36mexport[39m [36mfunction[39m [33mSubjectCard[39m({ subject[33m,[39m scheme }[33m:[39m [33mProps[39m) {
+ [90m    |[39m                               [31m[1m^[22m[39m
+ [90m 26 |[39m   [36mconst[39m styles [33m=[39m themedStyles[scheme][33m;[39m
+ [90m 27 |[39m   [36mconst[39m accent [33m=[39m subjectAccents[scheme][subject[33m.[39mtone][33m;[39m
+ [90m 28 |[39m   [36mconst[39m clamped [33m=[39m [33mMath[39m[33m.[39mmin([33mMath[39m[33m.[39mmax(subject[33m.[39myieldPercent[33m,[39m [35m0[39m)[33m,[39m [35m100[39m)[33m;[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:25:31)
+  React.forwardRef$argument_0 (node_modules\react-native-safe-area-context\lib\module\SafeAreaView.web.js:23:3)
+  HomePane (app\index.tsx:32:21)
+  ThemeCrossfade (src\components\theme-crossfade.tsx:16:34)
+  Index (app\index.tsx:90:68)
+  AnimatedComponent#constructor (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:45:7)
+  animatedComponent (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:55:15)
+  KeyboardProvider (node_modules\react-native-keyboard-controller\lib\module\animated.js:43:5)
+  QueryClientProvider (node_modules\@tanstack\react-query\build\modern\QueryClientProvider.js:12:32)
+  ErrorBoundary (src\components\error-boundary.tsx:12:8)
+  NativeSafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\NativeSafeAreaProvider.web.js:13:3)
+  SafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\SafeAreaContext.js:15:3)
+  GestureHandlerRootView (node_modules\react-native-gesture-handler\lib\module\components\GestureHandlerRootView.web.js:8:3)
+  generateTitleAsString (node_modules\expo-router\vendor\react-helmet-async\lib\index.js:298:3)
+  withDevTools(App) (<anonymous>)"}) 
+
+Code: subject-card.tsx
+[0m [90m 30 |[39m
+ [90m 31 |[39m   [36mreturn[39m (
+[31m[1m>[22m[39m[90m 32 |[39m     [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mcard[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mtint }]}[33m>[39m
+ [90m    |[39m                                                          [31m[1m^[22m[39m
+ [90m 33 |[39m       [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mstripe[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mbar }]} [33m/[39m[33m>[39m
+ [90m 34 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mbody}[33m>[39m
+ [90m 35 |[39m         [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mtop}[33m>[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:32:58)
+  Refresh.performReactRefresh (node_modules\expo\build\async-require\setupFastRefresh.js:17:29) 
+
+Code: _layout.tsx
+[0m [90m 20 |[39m     [33m<[39m[33mGestureHandlerRootView[39m style[33m=[39m{styles[33m.[39mroot}[33m>[39m
+ [90m 21 |[39m       [33m<[39m[33mSafeAreaProvider[39m[33m>[39m
+[31m[1m>[22m[39m[90m 22 |[39m         [33m<[39m[33mErrorBoundary[39m[33m>[39m
+ [90m    |[39m         [31m[1m^[22m[39m
+ [90m 23 |[39m           [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+ [90m 24 |[39m             [33m<[39m[33mKeyboardProvider[39m[33m>[39m
+ [90m 25 |[39m               [33m<[39m[33mStack[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }} [33m/[39m[33m>[39m[0m
+Call Stack
+  RootLayout (app\_layout.tsx:22:9)
+Web  ERROR  
+
+Code: subject-card.tsx
+[0m [90m 30 |[39m
+ [90m 31 |[39m   [36mreturn[39m (
+[31m[1m>[22m[39m[90m 32 |[39m     [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mcard[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mtint }]}[33m>[39m
+ [90m    |[39m                                                          [31m[1m^[22m[39m
+ [90m 33 |[39m       [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mstripe[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mbar }]} [33m/[39m[33m>[39m
+ [90m 34 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mbody}[33m>[39m
+ [90m 35 |[39m         [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mtop}[33m>[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:32:58)
+  subjects.map$argument_0 (app\index.tsx:64:13)
+  HomePane (app\index.tsx:63:21)
+  ThemeCrossfade.props.render (app\index.tsx:123:11)
+  map$argument_0 (src\components\theme-crossfade.tsx:43:14)
+  ThemeCrossfade (src\components\theme-crossfade.tsx:32:47)
+  Index (app\index.tsx:119:7)
+  RootLayout (app\_layout.tsx:25:15)
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading 'tint')] 
+
+Code: subject-card.tsx
+[0m [90m 23 |[39m }[33m;[39m
+ [90m 24 |[39m
+[31m[1m>[22m[39m[90m 25 |[39m [36mexport[39m [36mfunction[39m [33mSubjectCard[39m({ subject[33m,[39m scheme }[33m:[39m [33mProps[39m) {
+ [90m    |[39m                               [31m[1m^[22m[39m
+ [90m 26 |[39m   [36mconst[39m styles [33m=[39m themedStyles[scheme][33m;[39m
+ [90m 27 |[39m   [36mconst[39m accent [33m=[39m subjectAccents[scheme][subject[33m.[39mtone][33m;[39m
+ [90m 28 |[39m   [36mconst[39m clamped [33m=[39m [33mMath[39m[33m.[39mmin([33mMath[39m[33m.[39mmax(subject[33m.[39myieldPercent[33m,[39m [35m0[39m)[33m,[39m [35m100[39m)[33m;[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:25:31)
+  React.forwardRef$argument_0 (node_modules\react-native-safe-area-context\lib\module\SafeAreaView.web.js:23:3)
+  HomePane (app\index.tsx:32:21)
+  ThemeCrossfade (src\components\theme-crossfade.tsx:16:34)
+  Index (app\index.tsx:90:68)
+  AnimatedComponent#constructor (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:45:7)
+  animatedComponent (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:55:15)
+  KeyboardProvider (node_modules\react-native-keyboard-controller\lib\module\animated.js:43:5)
+  QueryClientProvider (node_modules\@tanstack\react-query\build\modern\QueryClientProvider.js:12:32)
+  ErrorBoundary (src\components\error-boundary.tsx:12:8)
+  NativeSafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\NativeSafeAreaProvider.web.js:13:3)
+  SafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\SafeAreaContext.js:15:3)
+  GestureHandlerRootView (node_modules\react-native-gesture-handler\lib\module\components\GestureHandlerRootView.web.js:8:3)
+  encodeSpecialCharacters (node_modules\expo-router\vendor\react-helmet-async\lib\index.js:288:3)
+  withDevTools(App) (<anonymous>)"}) 
+
+Code: subject-card.tsx
+[0m [90m 30 |[39m
+ [90m 31 |[39m   [36mreturn[39m (
+[31m[1m>[22m[39m[90m 32 |[39m     [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mcard[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mtint }]}[33m>[39m
+ [90m    |[39m                                                          [31m[1m^[22m[39m
+ [90m 33 |[39m       [33m<[39m[33mView[39m style[33m=[39m{[styles[33m.[39mstripe[33m,[39m { backgroundColor[33m:[39m accent[33m.[39mbar }]} [33m/[39m[33m>[39m
+ [90m 34 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mbody}[33m>[39m
+ [90m 35 |[39m         [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mtop}[33m>[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:32:58) 
+
+Code: _layout.tsx
+[0m [90m 20 |[39m     [33m<[39m[33mGestureHandlerRootView[39m style[33m=[39m{styles[33m.[39mroot}[33m>[39m
+ [90m 21 |[39m       [33m<[39m[33mSafeAreaProvider[39m[33m>[39m
+[31m[1m>[22m[39m[90m 22 |[39m         [33m<[39m[33mErrorBoundary[39m[33m>[39m
+ [90m    |[39m         [31m[1m^[22m[39m
+ [90m 23 |[39m           [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+ [90m 24 |[39m             [33m<[39m[33mKeyboardProvider[39m[33m>[39m
+ [90m 25 |[39m               [33m<[39m[33mStack[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }} [33m/[39m[33m>[39m[0m
+Call Stack
+  RootLayout (app\_layout.tsx:22:9)
+Web Bundled 37ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 108ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 35ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 93ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 38ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 36ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web  ERROR  
+
+Code: study-plan.ts
+[0m [90m 104 |[39m
+ [90m 105 |[39m [36mexport[39m [36mfunction[39m fromISODate(iso[33m:[39m string)[33m:[39m [33mDate[39m [33m|[39m [36mnull[39m {
+[31m[1m>[22m[39m[90m 106 |[39m   [36mconst[39m match [33m=[39m [35m/^(\d{4})-(\d{2})-(\d{2})$/[39m[33m.[39mexec(iso[33m.[39mtrim())[33m;[39m
+ [90m     |[39m                                                      [31m[1m^[22m[39m
+ [90m 107 |[39m   [36mif[39m ([33m![39mmatch) [36mreturn[39m [36mnull[39m[33m;[39m
+ [90m 108 |[39m   [36mconst[39m year [33m=[39m [33mNumber[39m(match[[35m1[39m])[33m;[39m
+ [90m 109 |[39m   [36mconst[39m month [33m=[39m [33mNumber[39m(match[[35m2[39m])[33m;[39m[0m
+Call Stack
+  fromISODate (src\study-plan.ts:106:54)
+  daysUntil (src\study-plan.ts:134:18)
+  buildStudyPlan (src\study-plan.ts:205:16)
+  SubjectCard (src\components\subject-card.tsx:38:30)
+  Refresh.performReactRefresh (node_modules\expo\build\async-require\setupFastRefresh.js:17:29)
+  subjects.map$argument_0 (app\index.tsx:153:13)
+  HomePane (app\index.tsx:152:21)
+  ThemeWipe.props.render (app\index.tsx:318:11)
+  Index (app\index.tsx:313:7)
+  RootLayout (app\_layout.tsx:25:15)
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading 'trim')] 
+
+Code: subject-card.tsx
+[0m [90m 32 |[39m }[33m;[39m
+ [90m 33 |[39m
+[31m[1m>[22m[39m[90m 34 |[39m [36mexport[39m [36mfunction[39m [33mSubjectCard[39m({ subject[33m,[39m scheme }[33m:[39m [33mProps[39m) {
+ [90m    |[39m                               [31m[1m^[22m[39m
+ [90m 35 |[39m   [36mconst[39m styles [33m=[39m themedStyles[scheme][33m;[39m
+ [90m 36 |[39m   [36mconst[39m colors [33m=[39m themes[scheme][33m;[39m
+ [90m 37 |[39m   [36mconst[39m accent [33m=[39m subjectAccents[scheme][subject[33m.[39mtone][33m;[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:34:31)
+  React.forwardRef$argument_0 (node_modules\react-native-safe-area-context\lib\module\SafeAreaView.web.js:23:3)
+  HomePane (app\index.tsx:66:3)
+  Index (app\index.tsx:272:78)
+  AnimatedComponent#constructor (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:45:7)
+  animatedComponent (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:55:15)
+  KeyboardProvider (node_modules\react-native-keyboard-controller\lib\module\animated.js:43:5)
+  QueryClientProvider (node_modules\@tanstack\react-query\build\modern\QueryClientProvider.js:12:32)
+  ErrorBoundary (src\components\error-boundary.tsx:12:8)
+  NativeSafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\NativeSafeAreaProvider.web.js:13:3)
+  SafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\SafeAreaContext.js:15:3)
+  GestureHandlerRootView (node_modules\react-native-gesture-handler\lib\module\components\GestureHandlerRootView.web.js:8:3)
+  mapStateOnServer (node_modules\expo-router\vendor\react-helmet-async\lib\index.js:415:56)
+  withDevTools(App) (<anonymous>)"}) 
+
+Code: study-plan.ts
+[0m [90m 104 |[39m
+ [90m 105 |[39m [36mexport[39m [36mfunction[39m fromISODate(iso[33m:[39m string)[33m:[39m [33mDate[39m [33m|[39m [36mnull[39m {
+[31m[1m>[22m[39m[90m 106 |[39m   [36mconst[39m match [33m=[39m [35m/^(\d{4})-(\d{2})-(\d{2})$/[39m[33m.[39mexec(iso[33m.[39mtrim())[33m;[39m
+ [90m     |[39m                                                      [31m[1m^[22m[39m
+ [90m 107 |[39m   [36mif[39m ([33m![39mmatch) [36mreturn[39m [36mnull[39m[33m;[39m
+ [90m 108 |[39m   [36mconst[39m year [33m=[39m [33mNumber[39m(match[[35m1[39m])[33m;[39m
+ [90m 109 |[39m   [36mconst[39m month [33m=[39m [33mNumber[39m(match[[35m2[39m])[33m;[39m[0m
+Call Stack
+  fromISODate (src\study-plan.ts:106:54)
+  daysUntil (src\study-plan.ts:134:18)
+  buildStudyPlan (src\study-plan.ts:205:16)
+  SubjectCard (src\components\subject-card.tsx:38:30)
+  Refresh.performReactRefresh (node_modules\expo\build\async-require\setupFastRefresh.js:17:29) 
+
+Code: _layout.tsx
+[0m [90m 20 |[39m     [33m<[39m[33mGestureHandlerRootView[39m style[33m=[39m{styles[33m.[39mroot}[33m>[39m
+ [90m 21 |[39m       [33m<[39m[33mSafeAreaProvider[39m[33m>[39m
+[31m[1m>[22m[39m[90m 22 |[39m         [33m<[39m[33mErrorBoundary[39m[33m>[39m
+ [90m    |[39m         [31m[1m^[22m[39m
+ [90m 23 |[39m           [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+ [90m 24 |[39m             [33m<[39m[33mKeyboardProvider[39m[33m>[39m
+ [90m 25 |[39m               [33m<[39m[33mStack[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }} [33m/[39m[33m>[39m[0m
+Call Stack
+  RootLayout (app\_layout.tsx:22:9)
+Web Bundled 51ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web  ERROR  
+
+Code: study-plan.ts
+[0m [90m 104 |[39m
+ [90m 105 |[39m [36mexport[39m [36mfunction[39m fromISODate(iso[33m:[39m string)[33m:[39m [33mDate[39m [33m|[39m [36mnull[39m {
+[31m[1m>[22m[39m[90m 106 |[39m   [36mconst[39m match [33m=[39m [35m/^(\d{4})-(\d{2})-(\d{2})$/[39m[33m.[39mexec(iso[33m.[39mtrim())[33m;[39m
+ [90m     |[39m                                                      [31m[1m^[22m[39m
+ [90m 107 |[39m   [36mif[39m ([33m![39mmatch) [36mreturn[39m [36mnull[39m[33m;[39m
+ [90m 108 |[39m   [36mconst[39m year [33m=[39m [33mNumber[39m(match[[35m1[39m])[33m;[39m
+ [90m 109 |[39m   [36mconst[39m month [33m=[39m [33mNumber[39m(match[[35m2[39m])[33m;[39m[0m
+Call Stack
+  fromISODate (src\study-plan.ts:106:54)
+  daysUntil (src\study-plan.ts:134:18)
+  buildStudyPlan (src\study-plan.ts:205:16)
+  SubjectCard (src\components\subject-card.tsx:38:30)
+  subjects.map$argument_0 (app\index.tsx:153:13)
+  HomePane (app\index.tsx:152:21)
+  ThemeWipe.props.render (app\index.tsx:318:11)
+  ThemeWipe (src\components\theme-wipe.tsx:33:35)
+  Index (app\index.tsx:313:7)
+  RootLayout (app\_layout.tsx:25:15)
+Web  ERROR  [TypeError: Cannot read properties of undefined (reading 'trim')] 
+
+Code: subject-card.tsx
+[0m [90m 32 |[39m }[33m;[39m
+ [90m 33 |[39m
+[31m[1m>[22m[39m[90m 34 |[39m [36mexport[39m [36mfunction[39m [33mSubjectCard[39m({ subject[33m,[39m scheme }[33m:[39m [33mProps[39m) {
+ [90m    |[39m                               [31m[1m^[22m[39m
+ [90m 35 |[39m   [36mconst[39m styles [33m=[39m themedStyles[scheme][33m;[39m
+ [90m 36 |[39m   [36mconst[39m colors [33m=[39m themes[scheme][33m;[39m
+ [90m 37 |[39m   [36mconst[39m accent [33m=[39m subjectAccents[scheme][subject[33m.[39mtone][33m;[39m[0m
+Call Stack
+  SubjectCard (src\components\subject-card.tsx:34:31)
+  React.forwardRef$argument_0 (node_modules\react-native-safe-area-context\lib\module\SafeAreaView.web.js:23:3)
+  HomePane (app\index.tsx:66:3)
+  ThemeWipe (src\components\theme-wipe.tsx:18:29)
+  Index (app\index.tsx:272:78)
+  AnimatedComponent#constructor (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:45:7)
+  animatedComponent (node_modules\react-native-reanimated\lib\module\createAnimatedComponent\createAnimatedComponent.js:55:15)
+  KeyboardProvider (node_modules\react-native-keyboard-controller\lib\module\animated.js:43:5)
+  QueryClientProvider (node_modules\@tanstack\react-query\build\modern\QueryClientProvider.js:12:32)
+  ErrorBoundary (src\components\error-boundary.tsx:12:8)
+  NativeSafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\NativeSafeAreaProvider.web.js:13:3)
+  SafeAreaProvider (node_modules\react-native-safe-area-context\lib\module\SafeAreaContext.js:15:3)
+  GestureHandlerRootView (node_modules\react-native-gesture-handler\lib\module\components\GestureHandlerRootView.web.js:8:3)
+  _HelmetProvider#constructor (node_modules\expo-router\vendor\react-helmet-async\lib\index.js:482:5)
+  withDevTools(App) (<anonymous>)"}) 
+
+Code: study-plan.ts
+[0m [90m 104 |[39m
+ [90m 105 |[39m [36mexport[39m [36mfunction[39m fromISODate(iso[33m:[39m string)[33m:[39m [33mDate[39m [33m|[39m [36mnull[39m {
+[31m[1m>[22m[39m[90m 106 |[39m   [36mconst[39m match [33m=[39m [35m/^(\d{4})-(\d{2})-(\d{2})$/[39m[33m.[39mexec(iso[33m.[39mtrim())[33m;[39m
+ [90m     |[39m                                                      [31m[1m^[22m[39m
+ [90m 107 |[39m   [36mif[39m ([33m![39mmatch) [36mreturn[39m [36mnull[39m[33m;[39m
+ [90m 108 |[39m   [36mconst[39m year [33m=[39m [33mNumber[39m(match[[35m1[39m])[33m;[39m
+ [90m 109 |[39m   [36mconst[39m month [33m=[39m [33mNumber[39m(match[[35m2[39m])[33m;[39m[0m
+Call Stack
+  fromISODate (src\study-plan.ts:106:54)
+  daysUntil (src\study-plan.ts:134:18)
+  buildStudyPlan (src\study-plan.ts:205:16)
+  SubjectCard (src\components\subject-card.tsx:38:30) 
+
+Code: _layout.tsx
+[0m [90m 20 |[39m     [33m<[39m[33mGestureHandlerRootView[39m style[33m=[39m{styles[33m.[39mroot}[33m>[39m
+ [90m 21 |[39m       [33m<[39m[33mSafeAreaProvider[39m[33m>[39m
+[31m[1m>[22m[39m[90m 22 |[39m         [33m<[39m[33mErrorBoundary[39m[33m>[39m
+ [90m    |[39m         [31m[1m^[22m[39m
+ [90m 23 |[39m           [33m<[39m[33mQueryClientProvider[39m client[33m=[39m{queryClient}[33m>[39m
+ [90m 24 |[39m             [33m<[39m[33mKeyboardProvider[39m[33m>[39m
+ [90m 25 |[39m               [33m<[39m[33mStack[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }} [33m/[39m[33m>[39m[0m
+Call Stack
+  RootLayout (app\_layout.tsx:22:9)
+Web Bundled 37ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 37ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 38ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web  WARN  [expo-notifications] Listening to push token changes is not yet fully supported on web. Adding a listener will have no effect.
+Web Bundled 726ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 42ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+ ERROR  SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });
+    at constructor (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6612:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6632:16)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8426:22)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:4781:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8048:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8033:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8013:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13891:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7859:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7864:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7841:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:14100:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7789:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13813:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13723:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7737:23)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9411:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9908:23)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseBlock (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10318:10)
+    at TypeScriptParserMixin.parseFunctionBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9085:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9071:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13094:18)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10467:12
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9393:14)
+    at TypeScriptParserMixin.parseFunction (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10466:10)
+    at TypeScriptParserMixin.parseFunctionStatement (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10145:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9798:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10962:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13587:85)
+    at TypeScriptParserMixin.maybeParseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10918:31)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10837:29)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13315:20)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9886:27)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseModuleItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9751:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:36)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseProgram (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9613:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });]
+ ERROR  SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });
+    at constructor (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6612:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6632:16)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8426:22)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:4781:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8048:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8033:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8013:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13891:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7859:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7864:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7841:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:14100:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7789:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13813:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13723:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7737:23)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9411:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9908:23)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseBlock (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10318:10)
+    at TypeScriptParserMixin.parseFunctionBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9085:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9071:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13094:18)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10467:12
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9393:14)
+    at TypeScriptParserMixin.parseFunction (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10466:10)
+    at TypeScriptParserMixin.parseFunctionStatement (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10145:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9798:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10962:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13587:85)
+    at TypeScriptParserMixin.maybeParseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10918:31)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10837:29)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13315:20)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9886:27)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseModuleItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9751:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:36)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseProgram (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9613:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });]
+ ERROR  SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });
+    at constructor (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6612:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6632:16)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8426:22)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:4781:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8048:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8033:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8013:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13891:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7859:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7864:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7841:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:14100:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7789:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13813:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13723:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7737:23)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9411:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9908:23)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseBlock (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10318:10)
+    at TypeScriptParserMixin.parseFunctionBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9085:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9071:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13094:18)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10467:12
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9393:14)
+    at TypeScriptParserMixin.parseFunction (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10466:10)
+    at TypeScriptParserMixin.parseFunctionStatement (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10145:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9798:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10962:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13587:85)
+    at TypeScriptParserMixin.maybeParseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10918:31)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10837:29)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13315:20)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9886:27)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseModuleItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9751:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:36)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseProgram (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9613:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });]
+ ERROR  SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });
+    at constructor (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:369:19)
+    at TypeScriptParserMixin.raise (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6612:19)
+    at TypeScriptParserMixin.unexpected (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:6632:16)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8426:22)
+    at TypeScriptParserMixin.parseExprAtom (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:4781:20)
+    at TypeScriptParserMixin.parseExprSubscripts (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8048:23)
+    at TypeScriptParserMixin.parseUpdate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8033:21)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:8013:23)
+    at TypeScriptParserMixin.parseMaybeUnary (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13891:18)
+    at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7859:61)
+    at TypeScriptParserMixin.parseExprOps (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7864:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7841:23)
+    at TypeScriptParserMixin.parseMaybeConditional (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:14100:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7789:21)
+    at TypeScriptParserMixin.tsParseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13813:20)
+    at TypeScriptParserMixin.parseMaybeAssign (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13723:19)
+    at TypeScriptParserMixin.parseExpressionBase (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7737:23)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:39
+    at TypeScriptParserMixin.allowInAnd (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9411:16)
+    at TypeScriptParserMixin.parseExpression (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:7733:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9908:23)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:61)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseBlock (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10318:10)
+    at TypeScriptParserMixin.parseFunctionBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9085:24)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9071:10)
+    at TypeScriptParserMixin.parseFunctionBodyAndFinish (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13094:18)
+    at C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10467:12
+    at TypeScriptParserMixin.withSmartMixTopicForbiddingContext (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9393:14)
+    at TypeScriptParserMixin.parseFunction (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10466:10)
+    at TypeScriptParserMixin.parseFunctionStatement (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10145:17)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9798:21)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseStatementListItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9754:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10962:17)
+    at TypeScriptParserMixin.parseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13587:85)
+    at TypeScriptParserMixin.maybeParseExportDeclaration (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10918:31)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10837:29)
+    at TypeScriptParserMixin.parseExport (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13315:20)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9886:27)
+    at TypeScriptParserMixin.parseStatementContent (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:13438:18)
+    at TypeScriptParserMixin.parseStatementLike (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9774:17)
+    at TypeScriptParserMixin.parseModuleItem (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9751:17)
+    at TypeScriptParserMixin.parseBlockOrModuleBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10337:36)
+    at TypeScriptParserMixin.parseBlockBody (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:10330:10)
+    at TypeScriptParserMixin.parseProgram (C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\node_modules\@babel\parser\lib\index.js:9613:10)
+Web  ERROR  [TransformError: SyntaxError: C:\Users\DURGA PRASAD ANANTHA\OneDrive\Desktop\APP\src\components\lamp-cord.tsx: Unexpected token (211:33)
+
+  209 |   ).current;
+  210 |
+> 211 |   const lit = scheme === "dark"; = angle.interpolate({
+      |                                  ^
+  212 |     inputRange: [-35, 35],
+  213 |     outputRange: ["-35deg", "35deg"],
+  214 |   });]
+Web Bundled 47ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 55ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 48ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 47ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 48ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 46ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.
+Web Bundled 89ms node_modules\expo-router\entry.js (1 module)
+Web  INFO  %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+Web  WARN  [Reanimated] Reduced motion setting is enabled on this device. This warning is visible only in the development mode. Some animations will be disabled by default. You can override the behavior for individual animations, see https://docs.swmansion.com/react-native-reanimated/docs/guides/troubleshooting#reduced-motion-setting-is-enabled-on-this-device.

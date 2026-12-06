@@ -1,0 +1,166 @@
+{
+  "app_name": "ExamPulse",
+  "personality": "5 Brutalist Mobile (Swiss-grid utilitarian minimalism, strict structural grids, 0 radius, 1px/1.5pt solid borders, monosec timers/metrics)",
+  "personality_one_liner": "High-contrast, Swiss-grid inspired utilitarian minimalism for zero-bloat academic sprint planning and past-paper weightage analysis.",
+  "color": {
+    "surface": "#FAFAFA",
+    "onSurface": "#09090B",
+    "surfaceSecondary": "#FFFFFF",
+    "onSurfaceSecondary": "#52525B",
+    "surfaceTertiary": "#F4F4F5",
+    "onSurfaceTertiary": "#71717A",
+    "surfaceInverse": "#09090B",
+    "onSurfaceInverse": "#FAFAFA",
+    "brand": "#09090B",
+    "brandPrimary": "#09090B",
+    "onBrandPrimary": "#FAFAFA",
+    "brandSecondary": "#52525B",
+    "onBrandSecondary": "#FAFAFA",
+    "brandTertiary": "#E4E4E7",
+    "onBrandTertiary": "#09090B",
+    "success": "#16A34A",
+    "onSuccess": "#FFFFFF",
+    "warning": "#CA8A04",
+    "onWarning": "#FFFFFF",
+    "error": "#DC2626",
+    "onError": "#FFFFFF",
+    "info": "#2563EB",
+    "onInfo": "#FFFFFF",
+    "border": "#E4E4E7",
+    "borderStrong": "#09090B",
+    "divider": "#E4E4E7",
+    "muted": "#71717A",
+    "onBrand": "#FAFAFA"
+  },
+  "typography": {
+    "displayFontFamily": "SpaceGrotesk_700Bold",
+    "textFontFamily": "Inter_400Regular",
+    "monoFontFamily": "JetBrainsMono_400Regular",
+    "scale": {
+      "sm": 12,
+      "base": 14,
+      "lg": 16,
+      "xl": 20,
+      "2xl": 24
+    }
+  },
+  "spacing": {
+    "rule": "Strict 8px grid alignment (8, 16, 24, 32, 48), 0 radius, sharp 1px borders, compact utilitarian density.",
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48
+  },
+  "radius_tokens": {
+    "sm": 0,
+    "md": 0,
+    "lg": 0,
+    "pill": 0
+  },
+  "shadow_tier": "0",
+  "navigation": "bottom_tabs",
+  "icon_set": "Ionicons",
+  "glassmorphism": {
+    "enabled": false,
+    "do's": [
+      "Use solid 1px borders #E4E4E7",
+      "Strict Swiss-grid alignment",
+      "Monospace for timers and yields"
+    ],
+    "dont's": [
+      "No blur or glassmorphism",
+      "No rounded cards or gradients",
+      "No decorative avatars or gamification badges"
+    ]
+  },
+  "platform_libraries": {
+    "glass": {
+      "ios": "none",
+      "android": "none",
+      "low_end_android_fallback": "solid surfaceSecondary"
+    },
+    "image": "expo-image",
+    "blur": "none",
+    "bottom_sheet": "@gorhom/bottom-sheet",
+    "animation": "react-native-reanimated",
+    "gesture": "react-native-gesture-handler"
+  },
+  "screens": [
+    {
+      "name": "Subjects",
+      "purpose": "List unlimited custom subjects, exam countdowns, aggregate yield scores, and quick subject switcher.",
+      "states": {
+        "loading": "Centered monospace spinner with clean stark background",
+        "empty": "No subjects added yet. Tap + Add Subject to begin.",
+        "error": "Readable error message with Retry button"
+      },
+      "layout": "Header with app title 'EXAMPULSE', active subject selector chip rail, subject cards with 1px border, exam countdown timer in monospace, syllabus yield percentage, and quick action buttons for modules and past papers."
+    },
+    {
+      "name": "SubjectDetail",
+      "purpose": "Per-subject module management, syllabus heatmap yield rankings, and past-paper logger.",
+      "states": {
+        "loading": "Centered minimalist indicator",
+        "empty": "No modules or past paper logs added for this subject.",
+        "error": "Failed to load subject details. Retry."
+      },
+      "layout": "Tabbed or segmented view for Modules (Heatmap yield % & mastery toggles), Past Papers (tag logger & weightage analyzer), and Cram Sheet."
+    },
+    {
+      "name": "SprintTimer",
+      "purpose": "Execute strict 25-minute deep-work sprints with one 60-second pause, keep-awake, and completion notification.",
+      "states": {
+        "loading": "Initial timer state 25:00",
+        "empty": "Ready to sprint",
+        "error": "Timer interrupted alert"
+      },
+      "layout": "Oversized monospace countdown display (25:00), stark progress bar, Pause button (max 1 allowed per sprint), Quit button, and keep-awake indicator. Triggers active-recall 3-bullet modal upon completion."
+    },
+    {
+      "name": "RecallGate",
+      "purpose": "Mandatory 3-bullet active recall log with 140-character limit per bullet upon sprint completion.",
+      "states": {
+        "loading": "Form ready",
+        "empty": "Enter 3 key takeaways from this sprint session.",
+        "error": "Validation error if bullets empty or over 140 chars"
+      },
+      "layout": "Three clean bordered text input fields with real-time character counters (max 140), submit button to log sprint session and update streak/stats."
+    },
+    {
+      "name": "CramSheet",
+      "purpose": "Consolidated high-yield modules and recall summaries for rapid exam review.",
+      "states": {
+        "loading": "Loading cram sheet data",
+        "empty": "No cram notes available yet. Complete sprint sessions to populate.",
+        "error": "Failed to load cram sheet"
+      },
+      "layout": "Grouped list of high-yield modules sorted by yield percentage, collapsible past-paper question tags, and active recall summaries."
+    },
+    {
+      "name": "Settings",
+      "purpose": "Local SQLite database management, local JSON backup export/import via expo-file-system and expo-sharing, theme toggle, and notification settings.",
+      "states": {
+        "loading": "Reading local storage",
+        "empty": "No backup history",
+        "error": "Export/Import error alert"
+      },
+      "layout": "Clean utilitarian list of actions: Export JSON Backup, Import JSON Backup, Theme mode switch, Notification permissions status, and app info."
+    }
+  ],
+  "images": {},
+  "instructions_to_main_agent": [
+    "Strictly follow Swiss-grid utilitarian minimalism: #FAFAFA light bg, #09090B dark bg, 0px border radius, 1px solid #E4E4E7 borders.",
+    "Use monospace (JetBrains Mono) for all timers, percentages, counts, and dates; geometric sans (Inter / Space Grotesk) for titles and body.",
+    "Ensure unlimited custom subject CRUD, per-subject module management, and subject switching work seamlessly with local SQLite / async storage state.",
+    "Implement strict 25-minute sprint timer with keep-awake (expo-keep-awake), exactly one 60-second pause, and completion local notification.",
+    "Implement mandatory 3-bullet active recall gate modal (max 140 chars per bullet) upon sprint completion before session is logged.",
+    "Implement automated yield percentage calculation guarded against 0/0 = NaN, and normalize questionTag strings (trimmed, case-insensitive grouping).",
+    "Provide local Export/Import JSON Backup using expo-file-system and expo-sharing.",
+    "Wrap all forms and modals in SafeAreaView and KeyboardAvoidingView.",
+    "Provide zero decorative bloat: no gradients, no glassmorphism, no quotes, no avatars, no gamification badges."
+  ]
+}
+

@@ -1,0 +1,119 @@
+import asyncio
+import logging
+import os
+import uuid
+from contextlib import asynccontextmanager, suppress
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import AsyncGenerator, List
+
+from dotenv import load_dotenv
+from fastapi import FastAPI, APIRouter, Query
+from motor.motor_asyncio import AsyncIOMotorClient
+from pymongo import ASCENDING, DESCENDING, IndexModel
+from pydantic import BaseModel, Field
+from starlette.middleware.cors import CORSMiddleware
+
+
+ROOT_DIR = Path(__file__).parent
+load_dotenv(ROOT_DIR / ".env")
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+)
+logger = logging.getLogger(__name__)
+
+mongo_url = os.getenv("MONGO_URL", "mongodb://localhost:27017")
+database_name = os.getenv("DB_NAME", "test_database")
+client = AsyncIOMotorClient(mongo_url)
+db = client[database_name]
+
+
+INDEXES: dict[str, list[IndexModel]] = {
+    "status_checks": [
+        IndexModel([("id", ASCENDING)], name="id", unique=True),
+        IndexModel([("timestamp", DESCENDING)], name="timestamp_desc"),
+    ],
+}
+
+
+async def ensure_indexes() -> None:
+    for collection, models in INDEXES.items():
+        for model in models:
+            try:
+                await db[collection].create_indexes([model])
+            except Exception as exc:
+                logger.error(
+                    "ensure_indexes(%s.%s): %s",
+                    collection,
+                    model.document["name"],
+                    exc,
+                )
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI) -> AsyncGenerator[None, None]:
+    app.state.index_task = asyncio.create_task(ensure_indexes())
+    try:
+        yield
+    finally:
+        app.state.index_task.cancel()
+        with suppress(asyncio.CancelledError):
+            await app.state.index_task
+        client.close()
+
+
+app = FastAPI(lifespan=lifespan)
+api_router = APIRouter(prefix="/api")
+
+
+class StatusCheck(BaseModel):
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    client_name: str
+    timestamp: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
+
+class StatusCheckCreate(BaseModel):
+    client_name: str
+
+
+@app.get("/health", include_in_schema=False)
+@app.head("/health", include_in_schema=False)
+async def health():
+    return {"status": "ok"}
+
+
+@api_router.get("/")
+async def root():
+    return {"message": "Hello World"}
+
+
+@api_router.post("/status", response_model=StatusCheck)
+async def create_status_check(input: StatusCheckCreate):
+    status_obj = StatusCheck(client_name=input.client_name)
+    status_dict = status_obj.model_dump(mode="python")
+    await db.status_checks.insert_one(status_dict)
+    return status_obj
+
+
+@api_router.get("/status", response_model=List[StatusCheck])
+async def get_status_checks(limit: int = Query(20, ge=1, le=100)):
+    status_checks = await (
+        db.status_checks.find({}, {"_id": 0})
+        .sort("timestamp", DESCENDING)
+        .limit(limit)
+        .to_list(length=limit)
+    )
+    return [StatusCheck(**status_check) for status_check in status_checks]
+
+
+app.include_router(api_router)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_credentials=True,
+    allow_origins=["*"],
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
